@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Event Horizon</title>
+
+    <!-- Link CSS (clothes) -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>Event Horizon</h1>
+    </header>
+
+    <!-- SEARCH BAR -->
+    <input type="text" id="search" placeholder="Search event by name or date">
+
+    <!-- EVENTS LIST -->
+    <section id="events"></section>
+
+    <!-- ADD EVENT FORM -->
+    <section class="form-section">
+        <h2>Add New Event</h2>
+
+        <input type="text" id="eventName" placeholder="Event Name">
+        <input type="date" id="eventDate">
+        <textarea id="eventDescription" placeholder="Event Description"></textarea>
+
+        <button onclick="addEvent()">Add Event</button>
+        <p id="warning"></p>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>Made by Zarnain Aibak © 2026</p>
+    </footer>
+
+    <!-- Link JavaScript (brain) -->
+    <script src="script.js"></script>
+
+</body>
+</html>

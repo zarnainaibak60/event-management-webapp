@@ -1,0 +1,77 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    background: #f4f4f4;
+    text-align: center;
+}
+
+/* HEADER */
+header {
+    background: #4CAF50;
+    color: white;
+    padding: 20px;
+}
+
+/* SEARCH BAR */
+#search {
+    padding: 10px;
+    width: 80%;
+    margin: 20px;
+}
+
+/* EVENT CARDS */
+#events {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.event-card {
+    background: white;
+    width: 250px;
+    margin: 10px;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px gray;
+    transition: transform 0.2s;
+}
+
+.event-card:hover {
+    transform: scale(1.05);
+}
+
+/* PAST EVENTS */
+.past {
+    background: #ddd;
+}
+
+/* FORM */
+.form-section {
+    margin: 20px;
+}
+
+input, textarea {
+    display: block;
+    margin: 10px auto;
+    padding: 10px;
+    width: 80%;
+}
+
+button {
+    padding: 10px 20px;
+    background: #4CAF50;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #45a049;
+}
+
+/* FOOTER */
+footer {
+    background: #333;
+    color: white;
+    padding: 10px;
+}
